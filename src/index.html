@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/4.1.0/jquery.min.js" integrity="sha512-LAwtVcZXPhBWVFQr9JK27ozsjKIZWJ6Y811gxInOV82L55pvK12upCcTye8dhlVJ5iIllnd4LO0zq9Ue80vxbQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <link rel="stylesheet" href="Styles/style.css">
+    <title>Meu Restaurante</title>
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+            <i class="fa-solid fa-burger" id="nav_logo">FOOD</i>
+
+            <ul id="nav_list">
+                <li class="nav-link active">
+                    <a href="#home" class="nav-item">Início</a>
+                </li>
+                <li class="nav-link">
+                    <a href="#menu" class="nav-item">Cardápio</a>
+                </li>
+                <li class="nav-link">
+                    <a href="#testimonials" class="nav-item">Avaliações</a>
+                </li>
+            </ul>
+
+            <button class="btn-default">Peça aqui</button>
+            <button class="fa-solid fa-bars" id="mobile_btn"></button>
+        </nav>
+
+        <div id="mobile_menu">
+            <ul id="mobile_nav_list">
+                <li class="nav-link active">
+                    <a href="#home">Início</a>
+                </li>
+                <li class="nav-link">
+                    <a href="#menu">Cardápio</a>
+                </li>
+                <li class="nav-link">
+                    <a href="#testimonials">Avaliações</a>
+                </li>
+            </ul>
+
+            <button class="btn-default">Peça aqui</button>
+        </div>
+    </header>
+
+    <main id="content">
+        <section class="home" id="home">
+            <div class="shape"></div>
+
+            <div id="cta">
+                <h1 class="title">O sabor que vai até <span>você</span></h1>
+                <p>Seja bem vindo(a) ao nosso restaurante! Aqui nós servimos produtos de qualidade fora do comum. Fique à vontade para conhecer nossos pratos e veja também as avaliações de alguns clientes!</p>
+
+                <div id="cta_buttons">
+                    <a href="#menu" class="btn-default">Ver cardápio</a>
+
+                    <a href="tel:+31997839702" id="phone_button">
+                        <button class="btn-default">
+                            <i  class="fa-solid fa-phone"></i>
+                        </button>
+                        (31) 99783-9702
+                    </a>
+                </div>
+
+                <div class="social-media-buttons">
+                    <a href="">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div id="banner">
+                <img src="images/hero.png" alt="">
+            </div>
+        </section>
+
+        <section id="menu">
+            <h2 class="section-title">Cardápio</h1>
+            <h3 class="section-subtitle">Veja nossos pratos especiais</h3>
+
+            <div id="dishes">
+                <div id="dish">
+                    <div id="dish_heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <img src="images/dish.png" alt="" class="dish-image">
+
+                    <h2 class="dish-title">Lamen</h2>
+                    <span class="dish-description">Macarrão artesanal, caldo de frango, carne do porco cozida no shoyu, ovo cozido enriquecido.
+                    </span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(500+)</span>
+                    </div>
+
+                    <div class="dish-price">
+                        <h4>R$45,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div id="dish">
+                    <div id="dish_heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <img src="images/dish2.png" alt="" class="dish-image">
+
+                    <h2 class="dish-title">Misto quente</h2>
+                    <span class="dish-description">Pão estilo italiano, frango desfiado, cream cheese, salame defumado italiano, queijo prato.
+                    </span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(630+)</span>
+                    </div>
+
+                    <div class="dish-price">
+                        <h4>R$20,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div id="dish">
+                    <div id="dish_heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <img src="images/dish3.png" alt="" class="dish-image">
+
+                    <h2 class="dish-title">Salada de frutas</h2>
+                    <span class="dish-description">Kiwi, morango, banana, maçã, creme de maracujá
+                    </span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(200+)</span>
+                    </div>
+
+                    <div class="dish-price">
+                        <h4>R$30,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div id="dish">
+                    <div id="dish_heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <img src="images/dish4.png" alt="" class="dish-image">
+
+                    <h2 class="dish-title">Macarrão na chapa</h2>
+                    <span class="dish-description">Macarrão artesanal, camarão, tomate, pimentão, cebolinha e alho poró.
+                    </span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(600+)</span>
+                    </div>
+
+                    <div class="dish-price">
+                        <h4>R$55,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials">
+            <img src="images/chef.png" id="testimonials_chef">
+
+            <div id="testimonials_content">
+                <h2 class="section-title">Depoimentos</h2>
+                <h3 class="section-description">O que os clientes falam sobre nós</h3>
+
+                <div id="feedbacks">
+                    <div class="feedback">
+                        <img src="images/avatar.png" class="feedback-avatar" alt="">
+
+                        <div class="feedback-content">
+                            <p>
+                                Sadie Adler
+                                <span>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </span>
+                            </p>
+                            
+                            <p>
+                                "Nunca comi uma refeição tão saborosa em toda a minha vida. Os temperos, os ingredientes, o modo de preparo... tudo estava perfeito!"
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="feedback">
+                        <img src="images/avatar.png" class="feedback-avatar" alt="">
+
+                        <div class="feedback-content">
+                            <p>
+                                Abigail Roberts
+                                <span>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </span>
+                            </p>
+                            
+                            <p>
+                                "A salada de frutas sem dúvidas é a melhor do mundo. Nenhuma que eu comer vai se igualar a essa que estava em minhas mãos!"
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn-default">Ver mais avaliações</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <img src="images/wave.svg" alt="">
+
+        <div id="footer_itens">
+            <span id="copyright">
+                &copy;2026 Matheus Henrique
+            </span>
+
+            <div class="social-media-buttons">
+                <a href="">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <a href="">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="JavaScript/script.js"></script>
+</body>
+</html>
